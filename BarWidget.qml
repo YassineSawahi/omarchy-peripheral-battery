@@ -2,6 +2,7 @@ import QtQuick
 import Quickshell
 import Quickshell.Io
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 
 BarWidget {
@@ -368,7 +369,7 @@ BarWidget {
                 width: card.hasLevel ? parent.width * Math.max(0, Math.min(100, card.dev.level)) / 100 : 0
                 height: parent.height
                 radius: parent.radius
-                color: card.hasLevel && root.isLow(card.dev) ? root.bar.urgent : Color.accent
+                color: card.hasLevel && root.isLow(card.dev) ? root.bar.urgent : Commons.Color.accent
                 opacity: card.dev && card.dev.stale ? 0.5 : 1
               }
             }

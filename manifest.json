@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "io.github.yassinesawahi.peripheral-battery",
   "name": "Peripheral battery",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "Yassine Sawahi",
   "homepage": "https://github.com/YassineSawahi/omarchy-peripheral-battery",
   "license": "MIT",
